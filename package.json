@@ -1,0 +1,13 @@
+{
+  "name": "envmatrix",
+  "version": "1.0.0",
+  "description": "Cross-reference environment variables referenced in code against .env.example",
+  "type": "module",
+  "bin": {
+    "envmatrix": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
